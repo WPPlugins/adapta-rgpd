@@ -1,0 +1,191 @@
+{{!
+
+ Copyright (c) 2018 superadmin (email : superadmin@superadmin.es)
+
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License, version 2 or, at
+ your discretion, any later version, as published by the Free
+ Software Foundation.
+
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+
+ You should have received a copy of the GNU General Public License
+ along with this program; if not, write to the Free Software
+ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
+
+}}
+
+<h2>Identificación y Titularidad</h2>
+
+
+<p>
+	{{#pais-ue}}
+	En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y Comercio Electrónico, a continuación se exponen los datos identificativos del titular.
+	{{/pais-ue}}
+	{{^pais-ue}}
+	A continuación se exponen los datos identificativos del titular.
+	{{/pais-ue}}
+</p>
+
+
+<p>
+	<ul>
+		<li><b>Titular:</b> {{titular}}</li>
+		{{#id-fiscal}}<li><b>NIF/CIF:</b> {{id-fiscal}}</li>{{/id-fiscal}}
+		<li><b>Domicilio:</b> {{# domicilio }} {{domicilio}}, {{/ domicilio }} {{provincia}} - {{pais-nombre}}.</li>
+		{{#correo }}<li><b>Correo electrónico:</b> {{correo}}</li>{{/correo}}
+	</ul>
+</p>
+
+{{# finalidad }}
+<h2>Finalidad</h2>
+<p>
+	La finalidad del sitio web <a rel="nofollow" href="{{dominio}}">{{dominio}}</a> es {{finalidad}}
+</p>
+{{/ finalidad}}
+
+
+<h2>Condiciones de Uso</h2>
+<p>
+	La simple y mera utilización de la página Web otorga la condición de usuario de la página, bien sea persona física o jurídica, y obligatoriamente implica la aceptación completa, plena y sin reservas de todas y cada una de las cláusulas y condiciones generales incluidas en el Aviso Legal. Si el Usuario no estuviera conforme con las cláusulas y condiciones de uso de este Aviso Legal, se abstendrá de utilizar la página Web.
+</p>
+
+<p>
+	El usuario queda informado, y acepta, que el acceso a la presente web no supone, en modo alguno, el inicio de una relación comercial con {{titular}}. 
+</p>
+
+<p>
+	A través de la página Web el {{titular}} facilita a los usuarios el acceso y la utilización de diversos Contenidos publicados por medio de Internet.
+</p>
+
+<p>
+	A tal efecto, el Usuario se obliga y se compromete a NO utilizar cualquiera de los Contenidos con fines o efectos ilícitos, prohibidos en el Aviso Legal o por la legislación vigente, lesivos de los derechos e intereses de terceros, o que de cualquier forma puedan dañar, inutilizar, sobrecargar, deteriorar o impedir la normal utilización de los Contenidos, los equipos informáticos o los documentos, archivos y toda clase de contenidos almacenados en cualquier equipo informático propios o contratados por {{titular}}, de otros Usuarios o de cualquier usuario de Internet (hardware y software).
+</p>
+
+
+{{# clause-edad }}
+<p>
+	Debes tener al menos 18 años de edad para usar nuestros Servicios o la mayoría de edad que se requiera en tu país para registrarte en nuestros Servicios o utilizarlos. Si resides en un país que no pertenezca a la Región europea, debes tener al menos 13 años de edad para usar nuestros Servicios o la mayoría de edad que se requiera en tu país para registrarte en nuestros Servicios o utilizarlos. Además de tener la edad mínima requerida para usar nuestros Servicios en virtud de la ley aplicable, si no tienes la edad suficiente para poder aceptar nuestras Condiciones en tu país, tu padre, madre, o tutor deben aceptar nuestras Condiciones en tu nombre.
+</p>
+{{/ clause-edad }}
+
+
+
+<h2>Medidas de seguridad</h2>
+
+<p>
+	Los datos personales comunicados por el usuario a {{titular}} pueden ser almacenados en bases de datos automatizadas o no, cuya titularidad corresponde en exclusiva a {{titular}}, asumiendo ésta todas las medidas de índole técnica, organizativa y de seguridad que garantizan la confidencialidad, integridad y calidad de la información contenida en las mismas de acuerdo con lo establecido en la normativa vigente en protección de datos. 
+</p>
+<p>
+	No obstante, el usuario debe ser consciente de que las medidas de seguridad de los sistemas informáticos en Internet no son enteramente fiables y que, por tanto {{titular}} no puede garantizar la inexistencia de malware u otros elementos que puedan producir alteraciones en los sistemas informáticos (software y hardware) del usuario o en sus documentos electrónicos y ficheros contenidos en los mismos aunque se ponen todos los medios necesarios y las medidas de seguridad oportunas para evitar la presencia de estos elementos dañinos.
+</p>
+
+
+{{#privacidadURL}}
+<h2>Datos personales que recabamos y cómo lo hacemos</h2>
+<p>	
+	Puedes consultar toda la información relativa a los datos personales que recogemos en la página de <a href="{{privacidadURL}}" rel="nofollow">política de privacidad</a>.
+</p>
+{{/privacidadURL}}
+
+<h2>Contenidos</h2>
+<p>
+	{{titular}} ha obtenido la información y los materiales incluidos en la Web de fuentes consideradas como fiables, pero, si bien se han tomado medidas razonables para asegurarse de que la Información contenida sea correcta, {{titular}} no garantiza que sea exacta, completa, o actualizada. {{titular}} declina expresamente cualquier responsabilidad por error u omisión en la Información contenida en las páginas de esta Web.
+</p>
+
+<p>
+	Queda prohibido transmitir o enviar a través de la Web cualquier contenido ilegal o ilícito, virus informáticos, o mensajes que, en general, afecten o violen derechos de {{titular}} o de terceros.
+</p>
+
+<p>
+	Los contenidos de esta Web tienen únicamente finalidad informativa y bajo ninguna circunstancia deben usarse ni considerarse como oferta de venta, solicitud de una oferta de compra ni recomendación para realizar cualquier otra operación, salvo que así se indique expresamente.
+</p>
+
+<p>
+	{{titular}} se reserva el derecho a modificar, suspender, cancelar o restringir el contenido de la Web, los vínculos o la información obtenida a través de ella, sin necesidad de previo aviso.
+</p>
+
+<p>
+	{{titular}} no es responsable de los datos y perjuicios que pudieran derivarse de la utilización de los documentos por el usuario receptor.
+</p>
+
+
+<h2>Política de cookies</h2>
+{{# cookiesURL }}
+<p>
+	Puede consultar aquí <a target="_blank" rel="nofollow" href="{{ cookiesURL }}"> la política de cookies</a>.
+</p>
+{{/ cookiesURL }}
+{{^cookiesURL}}
+<p>
+	{{titular}} sólo obtiene y conserva la siguiente información acerca de los visitantes de nuestro Web:
+</p>
+<p>
+	<ul>
+		<li>El nombre de dominio del proveedor (PSI) y/o dirección IP que les da acceso a la red.</li>
+		<li>La fecha y hora de acceso a nuestro Web.</li>
+		<li>La dirección de Internet desde la que partió el link que dirige a nuestro Web.</li>
+		<li>El número de visitantes diarios de cada sección.</li>
+		<li>La información obtenida es totalmente anónima, y en ningún caso puede ser asociada a un usuario concreto e identificado.</li>
+	</ul>
+</p>
+{{/cookiesURL}}
+
+
+<h2>Enlaces de acceso a otros sitios web</h2>
+<p>
+	{{titular}} proporciona al usuario el acceso a otros sitios Web de terceras personas mediante links (enlaces) con la finalidad exclusiva de informarle sobre la existencia de otras fuentes de información en Internet con las que podrá ampliar los datos que se le ofrecen en este sitio Web.
+</p>
+
+<p>
+	Estos enlaces a otros sitios Web no suponen en ningún caso una sugerencia o recomendación de visitar las páginas Web de destino, que se encuentran fuera del control de {{titular}}, por lo que {{titular}}. no es responsable del contenido de los sitios Web vinculados ni del resultado obtenido por el usuario a través de dichos enlaces hipertextuales.
+</p>
+
+<p>
+	Asimismo, {{titular}} no responde de los links o enlaces ubicados en los sitios vinculados a los que proporciona acceso.
+</p>
+
+<h2>Propiedad intelectual e industrial </h2>
+<p>
+	Todos los derechos están reservados. Todo acceso a esta página Web está sujeto a las siguientes condiciones: la reproducción, almacenaje permanente y la difusión de los contenidos o cualquier otro uso que tenga finalidad pública o comercial queda expresamente prohibida sin el consentimiento previo expreso y por escrito de {{titular}}.
+</p>
+
+
+
+<h2>Limitación de responsabilidad</h2>
+<p>
+	La información y servicios incluidos o disponibles a través del sitio <a href="{{dominio}}" rel="nofollow">{{dominio}}</a> pueden incluir incorrecciones o errores tipográficos. De forma periódica se incorporan cambios a la información contenida. {{titular}} puede introducir en cualquier momento mejoras y/o cambios en los servicios o contenidos.
+</p>
+<p>
+	{{titular}} declina cualquier responsabilidad en caso de que existan interrupciones o un mal funcionamiento de los servicios o contenidos ofrecidos en Internet, cualquiera que sea su causa. Asimismo, {{titular}} no se hace responsable por caídas de la red, pérdidas de negocio a consecuencia de dichas caídas, suspensiones temporales de fluido eléctrico o cualquier otro tipo de daño indirecto que le pueda ser causado a los Usuarios por causas ajenas a {{titular}}
+</p>
+<p>
+	{{titular}} no declara ni garantiza que los servicios o contenidos sean interrumpidos o que estén libres de errores, que los defectos sean corregidos, o que el servicio o el servidor que lo pone a disposición estén libres de virus u otros componentes nocivos sin perjuicio de que {{titular}} realiza sus mejores esfuerzos en evitar este tipo de incidentes. En caso de que el Usuario tomara determinadas decisiones o realizara acciones con base a la información incluida en cualquiera de los sitios Web, se recomienda la comprobación de la información recibida con otras fuentes.
+</p>
+
+{{# clause-exclusion }}
+<h2>Derecho de exclusión</h2>
+	{{titular}} se reserva el derecho a denegar o retirar el acceso a portal y/o los servicios ofrecidos sin necesidad de preaviso, a instancia propia o de un tercero, a aquellos usuarios que incumplan las presentes Condiciones Generales de Uso.
+{{/ clause-exclusion }}
+
+
+
+{{# provincia }}
+<h2>Juridiscción</h2>
+<p>
+	Para cuantas cuestiones se susciten sobre la interpretación, aplicación y cumplimiento de este Aviso Legal, así como de las reclamaciones que puedan derivarse de su uso, todos las partes intervinientes se someten a los Jueces y Tribunales de la provincia de {{provincia}}, renunciando de forma expresa a cualquier otro fuero que pudiera corresponderles.
+</p>
+{{/ provincia}}
+
+{{#correo}}
+<h2>Contacto</h2>
+<p>
+	En caso de que cualquier usuario tuviese alguna duda acerca de estas Condiciones legales o cualquier comentario sobre el portal <a href="{{dominio}}" rel="nofollow">{{dominio}}</a>, puede enviar un correo a {{correo}}. 
+</p>
+{{/correo}}
+
+
+
