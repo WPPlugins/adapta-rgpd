@@ -2,9 +2,9 @@
 /**
  * Plugin Name: Adapta RGPD
  * Plugin URI:  https://superadmin.es/adapta-rgpd
- * Description: Te sirve para crear tus textos legales adecuados a las regulaciones europeas de privacidad RGPD y la LOPD de España.
- * Version:     1.0.0
- * Author:      SuperAdmin
+ * Description: Herramienta de ayuda para el cumplimiento del RGPD para empresas que realicen un tratamiento de datos personales de escaso riesgo.
+ * Version:     1.3.9
+ * Author:      Superadmin
  * Author URI:  https://superadmin.es
  * Donate link: https://superadmin.es
  * License:     GPLv2
@@ -14,12 +14,11 @@
  * @link    https://superadmin.es
  *
  * @package ARGPD
- * @version 1.0.0
- *
+ * @version 1.3.9
  */
 
 /**
- * Copyright (c) 2018 superadmin (email : superadmin@superadmin.es)
+ * Copyright (c) 2019 superadmin (email : superadmin@superadmin.es)
  *
  * This program is free software; you can redistribute it and/or modify
  * it under the terms of the GNU General Public License, version 2 or, at
@@ -71,7 +70,7 @@ final class Adapta_RGPD {
 	 * @var    string
 	 * @since  0.0.0
 	 */
-	const VERSION = '1.0.0';
+	const VERSION = '1.3.9';
 
 	/**
 	 * URL of plugin directory.
@@ -118,7 +117,7 @@ final class Adapta_RGPD {
 	 *
 	 * @since 0.0.0
 	 * @var ARGPD_Admin
-	 */	
+	 */
 	protected $admin;
 
 	/**
@@ -126,7 +125,7 @@ final class Adapta_RGPD {
 	 *
 	 * @since 0.0.0
 	 * @var ARGPD_Ui
-	 */	
+	 */
 	protected $argpd_ui;
 
 	/**
@@ -186,11 +185,11 @@ final class Adapta_RGPD {
 	public function plugin_classes() {
 
 		$this->admin = new ARGPD_Admin( $this );
-		
-		$this->argpd_ui= new ARGPD_Ui($this);
+
+		$this->argpd_ui = new ARGPD_Ui( $this );
 
 		$this->argpd_settings = new ARGPD_Settings( $this );
-		
+
 		$this->pages = new ARGPD_Pages( $this );
 
 		$this->integration = new ARGPD_Integration( $this );
@@ -215,16 +214,17 @@ final class Adapta_RGPD {
 	 * @since  0.0.0
 	 */
 	public function _activate() {
-		
+
 		// Bail early if requirements aren't met.
 		if ( ! $this->check_requirements() ) {
 			return;
 		}
 
-		// Make sure any rewrite functionality has been loaded.		
-		flush_rewrite_rules();
+		// Make sure any rewrite functionality has been loaded.
+		if ( function_exists( 'apache_get_modules' ) ) {
+			flush_rewrite_rules();
+		}
 	}
-
 
 
 	/**
@@ -234,9 +234,7 @@ final class Adapta_RGPD {
 	 * @since  0.0.0
 	 */
 	public function _deactivate() {
-		
 		// Add deactivation cleanup functionality here.
-		// $this->argpd_settings->update_setting("renuncia", 0);
 	}
 
 	/**
@@ -252,7 +250,7 @@ final class Adapta_RGPD {
 		}
 
 		// Load translated strings for plugin.
-		load_plugin_textdomain( 'adaptargpd', false, dirname( $this->basename ) . '/languages/' );
+		load_plugin_textdomain( 'argpd', false, dirname( $this->basename ) . '/languages/' );
 
 		// Initialize plugin classes.
 		$this->plugin_classes();
@@ -307,8 +305,10 @@ final class Adapta_RGPD {
 	 */
 	public function meets_requirements() {
 
-		// Do checks for required classes / functions or similar.
-		// Add detailed messages to $this->activation_errors array.
+		if ( version_compare( PHP_VERSION, '5.6', '<' ) ) {
+			return false;
+		}
+
 		return true;
 	}
 
@@ -320,7 +320,7 @@ final class Adapta_RGPD {
 	public function requirements_not_met_notice() {
 
 		// Compile default message.
-		$default_message = sprintf( __( 'Nos Adaptamos RGPD is missing requirements and has been <a href="%s">deactivated</a>. Please make sure all requirements are available.', 'adaptargpd' ), admin_url( 'plugins.php' ) );
+		$default_message = sprintf( __( 'La instalaci&oacute;n no cumple los requisitos, Adapta RGPD necesita al menos PHP 5.6, y el plugin ha sido <a href="%s">desactivado</a>.', 'adaptargpd' ), admin_url( 'plugins.php' ) );
 
 		// Default details to null.
 		$details = null;
@@ -378,7 +378,7 @@ final class Adapta_RGPD {
 	public static function include_file( $filename ) {
 		$file = self::dir( $filename . '.php' );
 		if ( file_exists( $file ) ) {
-			return include_once( $file );
+			return include_once $file;
 		}
 		return false;
 	}
@@ -423,7 +423,7 @@ function adaptargpd() {
 	return Adapta_RGPD::get_instance();
 }
 
-// init hooks
+// init hooks.
 add_action( 'plugins_loaded', array( adaptargpd(), 'hooks' ) );
 
 // Activation and deactivation.

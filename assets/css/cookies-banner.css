@@ -7,8 +7,8 @@
   padding-top:5px;
   font-size: 1em;
   clear:both;
-  font-weight: strong;
-  color: #333;
+  font-weight: strong;  
+  color: #6d6d6d;
   bottom:0px;
   position:fixed;
   left: 0px;
@@ -31,3 +31,7 @@
   color: #0080ff; 
   text-decoration: uppercase;
 }   
+
+.argpd-cookies button:hover,focus,active{
+  cursor: pointer;
+}

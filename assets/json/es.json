@@ -20,17 +20,27 @@
 		"subdivision": "Province"
 	},
 	{
+		"name": "Araba/Álava",
+		"code": "ES-VI",
+		"subdivision": "Province"
+	},
+	{
 		"name": "Asturias",
 		"code": "ES-O",
 		"subdivision": "Province"
 	},
+	{
+		"name": "Ávila",
+		"code": "ES-AV",
+		"subdivision": "Province"
+	},	
 	{
 		"name": "Badajoz",
 		"code": "ES-BA",
 		"subdivision": "Province"
 	},
 	{
-		"name": "Balears",
+		"name": "Baleares",
 		"code": "ES-PM",
 		"subdivision": "Province"
 	},
@@ -39,6 +49,11 @@
 		"code": "ES-B",
 		"subdivision": "Province"
 	},
+	{
+		"name": "Bizkaia",
+		"code": "ES-BI",
+		"subdivision": "Province"
+	},	
 	{
 		"name": "Burgos",
 		"code": "ES-BU",
@@ -53,6 +68,11 @@
 		"name": "Castellón",
 		"code": "ES-CS",
 		"subdivision": "Province"
+	},
+	{
+		"name": "Ceuta (Ciudad Autónoma)",
+		"code": "ES-CE",
+		"subdivision": "Autonomous City"
 	},
 	{
 		"name": "Ciudad Real",
@@ -95,7 +115,7 @@
 		"subdivision": "Province"
 	},
 	{
-		"name": "Guipúzcoa",
+		"name": "Gipuzkoa",
 		"code": "ES-SS",
 		"subdivision": "Province"
 	},
@@ -143,6 +163,11 @@
 		"name": "Madrid",
 		"code": "ES-M",
 		"subdivision": "Province"
+	},
+	{
+		"name": "Melilla (Ciudad Autónoma)",
+		"code": "ES-ML",
+		"subdivision": "Autonomous City"
 	},
 	{
 		"name": "Murcia",
@@ -225,11 +250,6 @@
 		"subdivision": "Province"
 	},
 	{
-		"name": "Vizcaya",
-		"code": "ES-BI",
-		"subdivision": "Province"
-	},
-	{
 		"name": "Zamora",
 		"code": "ES-ZA",
 		"subdivision": "Province"
@@ -237,16 +257,6 @@
 	{
 		"name": "Zaragoza",
 		"code": "ES-Z",
-		"subdivision": "Province"
-	},
-	{
-		"name": "Álava",
-		"code": "ES-VI",
-		"subdivision": "Province"
-	},
-	{
-		"name": "Ávila",
-		"code": "ES-AV",
 		"subdivision": "Province"
 	}
 ]

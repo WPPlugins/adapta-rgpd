@@ -1,4 +1,4 @@
-# Nos Adaptamos RGPD Assets #
+# Adapta RGPD Assets #
 https://superadmin.es
 Copyright (c) 2018 superadmin
 Licensed under the GPLv2 license.
